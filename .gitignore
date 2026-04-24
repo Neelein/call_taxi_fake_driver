@@ -1,0 +1,6 @@
+makefile
+*.env
+dockerfile
+*.json
+*.sum
+.dockerignore
